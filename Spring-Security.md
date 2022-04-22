@@ -29,3 +29,15 @@ The authorize Tag
     Manage Users
 </sec:authorize>
 ```
+
+***
+
+UserService.java
+```java
+...
+@Autowired
+private BCryptPasswordEncoder encoder;
+...
+String encPassword = encoder.encode(rawPassword);
+...
+```
