@@ -41,3 +41,7 @@ private BCryptPasswordEncoder encoder;
 String encPassword = encoder.encode(rawPassword);
 ...
 ```
+
+***
+![Security 인증 절차](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fcs4tgw%2FbtqEIKq0DF4%2FFm93FYLNM8fZKmSwFrEchK%2Fimg.png)
+출처 : https://getinthere.tistory.com/29?category=884180
